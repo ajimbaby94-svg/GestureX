@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GestureX</string>
+    <string name="accessibility_service_label">GestureX Control Service</string>
+    <string name="accessibility_service_description">Allows GestureX to perform real Android system navigation (Back, Home, Recents, Notifications, Quick Settings), take screenshots (Android 9+), lock the screen (Android 9+), and launch user-selected apps when triggered by camera or touch gestures. GestureX never reads screen text, passwords, or private notifications.</string>
+    <string name="fgs_channel_name">GestureX Tracking Engine</string>
+    <string name="fgs_channel_description">Keeps real-time camera hand gesture tracking active while running in the background.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "GestureX",
+  "description": "Real-time native Android hand-tracking and touch gesture automation engine with CameraX, MediaPipe, Accessibility global actions, Foreground Service, and battery diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
